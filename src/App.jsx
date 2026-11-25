@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Header from './components/common/Header';
 import Hero from './components/sections/Hero';
+import Projects from './components/sections/Projects';
 import About from './components/sections/About';
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
       <Header theme={theme} toggleTheme={toggleTheme} />
       <main id="main-content">
         <Hero />
+        <Projects />
         <About />
       </main>
     </div>
