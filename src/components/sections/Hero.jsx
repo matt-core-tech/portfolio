@@ -65,44 +65,58 @@ export default function Hero() {
                 <ArrowDownRight size={18} aria-hidden="true" />
               </a>
 
-              <a href="#contact" className="btn btn-secondary">
-                <span>Initiate Contact</span>
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </a>
+              {profileData.links.github && (
+                <a
+                  href={profileData.links.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                  aria-label="View GitHub Profile"
+                >
+                  <span>GitHub Profile</span>
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
+              )}
             </div>
 
             {/* Social & Verification Channels */}
             <div className="hero-socials">
               <span className="socials-label font-mono">CHANNELS:</span>
               <div className="socials-list">
-                <a
-                  href={profileData.links.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-link"
-                  aria-label="GitHub Profile"
-                >
-                  <GithubIcon size={16} />
-                  <span>GitHub</span>
-                </a>
-                <a
-                  href={profileData.links.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-link"
-                  aria-label="LinkedIn Profile"
-                >
-                  <LinkedinIcon size={16} />
-                  <span>LinkedIn</span>
-                </a>
-                <a
-                  href={`mailto:${profileData.links.email}`}
-                  className="social-link"
-                  aria-label="Direct Email"
-                >
-                  <Mail size={16} aria-hidden="true" />
-                  <span>Email</span>
-                </a>
+                {profileData.links.github && (
+                  <a
+                    href={profileData.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-link"
+                    aria-label="GitHub Profile"
+                  >
+                    <GithubIcon size={16} />
+                    <span>GitHub</span>
+                  </a>
+                )}
+                {profileData.links.linkedin && (
+                  <a
+                    href={profileData.links.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-link"
+                    aria-label="LinkedIn Profile"
+                  >
+                    <LinkedinIcon size={16} />
+                    <span>LinkedIn</span>
+                  </a>
+                )}
+                {profileData.links.email && (
+                  <a
+                    href={`mailto:${profileData.links.email}`}
+                    className="social-link"
+                    aria-label="Direct Email"
+                  >
+                    <Mail size={16} aria-hidden="true" />
+                    <span>Email</span>
+                  </a>
+                )}
               </div>
             </div>
           </div>
