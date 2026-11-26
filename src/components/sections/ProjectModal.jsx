@@ -129,7 +129,16 @@ export default function ProjectModal({ project, isOpen, onClose, triggerRef }) {
                 {links.github && (
                   <span className="spec-link-item font-mono text-xs">
                     <span className="link-type">GITHUB:</span>
-                    <span className="link-target text-muted">{links.github}</span>
+                    <a
+                      href={links.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="spec-link-anchor text-accent"
+                      aria-label={`View ${title} repository on GitHub (opens in a new tab)`}
+                    >
+                      <span>{links.github.replace('https://github.com/', '')}</span>
+                      <ArrowUpRight size={13} aria-hidden="true" />
+                    </a>
                   </span>
                 )}
                 {links.docs && (

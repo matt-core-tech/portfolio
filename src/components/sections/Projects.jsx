@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { ArrowUpRight, FolderGit2, Layers, Cpu, Smartphone, Database, Terminal, ArrowRight } from 'lucide-react';
+import { ArrowUpRight, FolderGit2, Layers, Cpu, Terminal, ArrowRight, Search, Code2 } from 'lucide-react';
 import { projectsSectionData, projectsData } from '../../data/projectsData';
 import ProjectModal from './ProjectModal';
 
@@ -8,12 +8,23 @@ export default function Projects() {
   const [activeProject, setActiveProject] = useState(null);
   const triggerRef = useRef(null);
 
-  const categories = ['ALL', 'Mobile Development', 'Embedded Systems & IoT', 'Backend Systems', 'Systems & Research'];
+  const categories = [
+    'ALL',
+    'Information Retrieval',
+    'Machine Learning',
+    'Automata & Theory',
+    'C++ Systems'
+  ];
 
   const filteredProjects =
     selectedCategory === 'ALL'
       ? projectsData
       : projectsData.filter((p) => p.category === selectedCategory);
+
+  const getCategoryCount = (cat) => {
+    if (cat === 'ALL') return projectsData.length;
+    return projectsData.filter((p) => p.category === cat).length;
+  };
 
   const openProjectModal = (project, event) => {
     triggerRef.current = event.currentTarget;
@@ -27,14 +38,14 @@ export default function Projects() {
   // Icon mapping for project categories
   const getCategoryIcon = (category) => {
     switch (category) {
-      case 'Mobile Development':
-        return <Smartphone size={15} aria-hidden="true" />;
-      case 'Embedded Systems & IoT':
+      case 'Information Retrieval':
+        return <Search size={15} aria-hidden="true" />;
+      case 'Machine Learning':
         return <Cpu size={15} aria-hidden="true" />;
-      case 'Backend Systems':
-        return <Database size={15} aria-hidden="true" />;
-      case 'Systems & Research':
+      case 'Automata & Theory':
         return <Terminal size={15} aria-hidden="true" />;
+      case 'C++ Systems':
+        return <Code2 size={15} aria-hidden="true" />;
       default:
         return <Layers size={15} aria-hidden="true" />;
     }
@@ -72,7 +83,9 @@ export default function Projects() {
                   className={`filter-btn font-mono text-xs ${selectedCategory === cat ? 'filter-active' : ''}`}
                   aria-pressed={selectedCategory === cat}
                 >
-                  {cat === 'ALL' ? 'ALL [04]' : cat}
+                  {cat === 'ALL'
+                    ? `ALL [0${projectsData.length}]`
+                    : `${cat.toUpperCase()} [0${getCategoryCount(cat)}]`}
                 </button>
               ))}
             </div>
@@ -81,7 +94,7 @@ export default function Projects() {
 
         {/* Editorial Project Showcase Layout */}
         <div className="projects-showcase">
-          {filteredProjects.map((project, index) => {
+          {filteredProjects.map((project) => {
             const isFeatured = project.featured;
 
             return (
@@ -139,14 +152,31 @@ export default function Projects() {
                       <span className="text-primary">{project.timeline}</span>
                     </div>
 
-                    <button
-                      onClick={(e) => openProjectModal(project, e)}
-                      className="btn btn-case-study"
-                      aria-label={`Read case study: ${project.title}`}
-                    >
-                      <span>Read Case Study</span>
-                      <ArrowRight size={16} aria-hidden="true" />
-                    </button>
+                    <div className="project-card-actions">
+                      <button
+                        onClick={(e) => openProjectModal(project, e)}
+                        className="btn btn-case-study"
+                        aria-label={`Read case study: ${project.title}`}
+                      >
+                        <span>Read Case Study</span>
+                        <ArrowRight size={16} aria-hidden="true" />
+                      </button>
+
+                      {project.links.github && (
+                        <a
+                          href={project.links.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn-card-github"
+                          aria-label={`View ${project.title} repository on GitHub (opens in a new tab)`}
+                          title="View GitHub Repository"
+                        >
+                          <FolderGit2 size={15} aria-hidden="true" />
+                          <span className="font-mono text-xs desktop-only">Code</span>
+                          <ArrowUpRight size={12} aria-hidden="true" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </article>
