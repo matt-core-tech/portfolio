@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowDownRight, ArrowUpRight, Mail, Cpu, Smartphone, Database, Terminal, Network } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Mail, Cpu, Smartphone, Database, Terminal, Network, FileDown } from 'lucide-react';
 import { profileData } from '../../data/profileData';
 
 // Clean, standalone SVG icons for GitHub & LinkedIn to guarantee 0-dependency stability
@@ -65,16 +65,15 @@ export default function Hero() {
                 <ArrowDownRight size={18} aria-hidden="true" />
               </a>
 
-              {profileData.links.github && (
+              {profileData.links.cv && (
                 <a
-                  href={profileData.links.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={profileData.links.cv}
+                  download="Mathews_Chishimba_Resume.pdf"
                   className="btn btn-secondary"
-                  aria-label="View GitHub Profile"
+                  aria-label="Download Curriculum Vitae in PDF format"
                 >
-                  <span>GitHub Profile</span>
-                  <ArrowUpRight size={16} aria-hidden="true" />
+                  <FileDown size={16} aria-hidden="true" />
+                  <span>Download CV</span>
                 </a>
               )}
             </div>

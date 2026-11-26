@@ -61,6 +61,13 @@ export default function About() {
                   <p className="academic-val text-primary font-medium">{academic.standing}</p>
                 </div>
 
+                {academic.gpa && (
+                  <div className="academic-item">
+                    <span className="font-mono text-xs text-muted">ACADEMIC STANDING & GPA</span>
+                    <p className="academic-val text-accent font-mono text-sm">{academic.gpa}</p>
+                  </div>
+                )}
+
                 <div className="academic-item">
                   <span className="font-mono text-xs text-muted">DEGREE PROGRAM</span>
                   <p className="academic-val text-primary">{academic.degree}</p>

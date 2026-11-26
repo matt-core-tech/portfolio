@@ -1,29 +1,29 @@
 /**
  * Profile & Personal Identity Data
  * 
- * Replace placeholders here to personalize your entire portfolio.
- * No UI components need to be modified when updating this information.
+ * Verified identity, contact channels, and core navigation structure.
  */
 export const profileData = {
   // Identity & Core Information
-  name: "Alex Rivera", // Placeholder: Replace with your full name
-  shortName: "Alex",
-  role: "Final-Year Computer Science Student",
-  focus: "Systems, Embedded & Applied Software Engineering",
+  name: "Mathews Chishimba",
+  shortName: "Mathews",
+  role: "Computer Science Student & Software Engineer",
+  focus: "Systems, Formal Automata & Applied Software Engineering",
   availabilityStatus: "Available for Software Engineering & Research Roles (2026/2027)",
-  location: "Harare / Remote", // Placeholder: Replace with your location
+  location: "Ndola / Kitwe, Zambia",
 
   // Hero Section Statements
-  heroTitle: "Building systems with curiosity, technical rigor, and architectural restraint.",
+  heroTitle: "Building software with algorithmic rigor, system restraint, and practical purpose.",
   heroSummary: 
-    "I am a final-year Computer Science student exploring software engineering, distributed backends, IoT and embedded systems, and applied research. I build software designed to solve concrete, real-world problems.",
+    "I am a 4th-year Computer Science student at Northrise University (3.53 GPA, Dean's List Award recipient) exploring systems programming, automata & compiler theory, applied machine learning, and clean web engineering. I design and build software grounded in first-principles correctness.",
 
   // External Verification & Social Links
   links: {
     github: "https://github.com/matt-core-tech",
-    linkedin: null,
-    email: null,
-    cv: null
+    linkedin: "https://www.linkedin.com/in/mathews-chishimba-082a9333a/",
+    email: "mathews.nate29@gmail.com",
+    phones: ["+260 761 439 030", "+260 978 935 141"],
+    cv: `${import.meta.env.BASE_URL}documents/Mathews_Chishimba_Resume.pdf`
   },
 
   // Navigation Links
@@ -31,7 +31,7 @@ export const profileData = {
     { label: "Selected Work", href: "#projects", index: "01" },
     { label: "About", href: "#about", index: "02" },
     { label: "Technical Skills", href: "#skills", index: "03" },
-    { label: "Writing & Notes", href: "#writing", index: "04" },
+    { label: "Experience", href: "#experience", index: "04" },
     { label: "Contact", href: "#contact", index: "05" }
   ]
 };

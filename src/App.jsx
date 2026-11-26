@@ -3,6 +3,9 @@ import Header from './components/common/Header';
 import Hero from './components/sections/Hero';
 import Projects from './components/sections/Projects';
 import About from './components/sections/About';
+import Skills from './components/sections/Skills';
+import Experience from './components/sections/Experience';
+import Contact from './components/sections/Contact';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
@@ -27,6 +30,9 @@ export default function App() {
         <Hero />
         <Projects />
         <About />
+        <Skills />
+        <Experience />
+        <Contact />
       </main>
     </div>
   );
