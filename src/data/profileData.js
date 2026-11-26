@@ -29,9 +29,9 @@ export const profileData = {
   // Navigation Links
   navigation: [
     { label: "Selected Work", href: "#projects", index: "01" },
-    { label: "About", href: "#about", index: "02" },
-    { label: "Technical Skills", href: "#skills", index: "03" },
-    { label: "Experience", href: "#experience", index: "04" },
+    { label: "Technical Skills", href: "#skills", index: "02" },
+    { label: "Experience", href: "#experience", index: "03" },
+    { label: "Education & Background", href: "#education", index: "04" },
     { label: "Contact", href: "#contact", index: "05" }
   ]
 };

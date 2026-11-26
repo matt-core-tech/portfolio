@@ -1,5 +1,5 @@
 import React from 'react';
-import { Code2, Cpu, BrainCircuit, Globe, Wrench, Award, CheckCircle2 } from 'lucide-react';
+import { Code2, Cpu, BrainCircuit, Globe, Wrench } from 'lucide-react';
 import { skillsData } from '../../data/skillsData';
 
 const domainIcons = {
@@ -11,7 +11,7 @@ const domainIcons = {
 };
 
 export default function Skills() {
-  const { marginalTag, sectionTitle, headline, domains, certifications } = skillsData;
+  const { marginalTag, sectionTitle, headline, domains } = skillsData;
 
   return (
     <section className="skills-section" id="skills" aria-labelledby="skills-heading">
@@ -19,7 +19,7 @@ export default function Skills() {
         {/* Section Header & Marginalia */}
         <div className="section-marginalia">
           <span className="marginal-tag font-mono">{marginalTag}</span>
-          <span className="marginal-index font-mono">03 // CAPABILITIES</span>
+          <span className="marginal-index font-mono">02 // CAPABILITIES</span>
         </div>
 
         {/* Editorial Heading */}
@@ -64,32 +64,6 @@ export default function Skills() {
               </div>
             );
           })}
-        </div>
-
-        {/* Certifications & Academic Honors Banner */}
-        <div className="certifications-banner">
-          <div className="cert-banner-header">
-            <div className="flex-row items-center gap-xs">
-              <Award size={18} className="text-accent" aria-hidden="true" />
-              <h3 className="font-mono text-xs text-muted uppercase">
-                ACADEMIC HONORS & CERTIFIED COMPETENCIES
-              </h3>
-            </div>
-            <span className="font-mono text-xs text-accent">VERIFIED</span>
-          </div>
-
-          <div className="cert-grid">
-            {certifications.map((cert, idx) => (
-              <div key={idx} className="cert-card">
-                <div className="cert-card-title-row">
-                  <CheckCircle2 size={16} className="text-accent flex-shrink-0" aria-hidden="true" />
-                  <h4 className="cert-title">{cert.title}</h4>
-                </div>
-                <div className="cert-issuer font-mono text-xs text-accent">{cert.issuer}</div>
-                <p className="cert-detail">{cert.detail}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

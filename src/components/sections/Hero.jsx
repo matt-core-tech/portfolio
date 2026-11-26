@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowDownRight, ArrowUpRight, Mail, Cpu, Smartphone, Database, Terminal, Network, FileDown } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Mail, Cpu, Globe, Database, Terminal, Network, FileDown } from 'lucide-react';
 import { profileData } from '../../data/profileData';
 
 // Clean, standalone SVG icons for GitHub & LinkedIn to guarantee 0-dependency stability
@@ -27,11 +27,11 @@ export default function Hero() {
 
   // System nodes representing engineering focus areas
   const nodes = [
-    { id: 'sys', label: 'Systems & OS', icon: Cpu, desc: 'Low-level execution, memory constraints, and concurrency' },
-    { id: 'iot', label: 'Embedded & IoT', icon: Network, desc: 'Microcontrollers, sensor buses, telemetry and telemetry pipelines' },
-    { id: 'backend', label: 'Backends & DBs', icon: Database, desc: 'Reliable APIs, structured schemas, caching and data integrity' },
-    { id: 'mobile', label: 'Mobile Interfaces', icon: Smartphone, desc: 'Clean native interactions, offline states, and client ergonomics' },
-    { id: 'research', label: 'Applied Research', icon: Terminal, desc: 'Evaluating algorithmic trade-offs and computational feasibility' },
+    { id: 'theory', label: 'Automata & Compilers', icon: Terminal, desc: 'Formal grammars, state machine minimization, and lexical compilation' },
+    { id: 'ir', label: 'Information Retrieval', icon: Database, desc: 'Vector space modeling, TF-IDF term weighting, and relevance ranking' },
+    { id: 'ml', label: 'Applied AI & ML', icon: Cpu, desc: 'Supervised predictive classification, feature engineering, and data annotation' },
+    { id: 'cpp', label: 'C++ Systems & Logic', icon: Network, desc: 'Memory models, input stream hardening, combinatorial constraint solving' },
+    { id: 'web', label: 'Web Platforms & CI/CD', icon: Globe, desc: 'Responsive client architectures, REST backends, and multi-platform automation' },
   ];
 
   return (

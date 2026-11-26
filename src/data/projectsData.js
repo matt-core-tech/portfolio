@@ -11,22 +11,22 @@
 export const projectsSectionData = {
   marginalTag: "[SECTION 01 // SELECTED WORK & CASE STUDIES]",
   sectionTitle: "Selected Projects",
-  headline: "Engineered systems across Information Retrieval, Applied Machine Learning, and C++ Systems.",
+  headline: "Engineered systems across Information Retrieval, Applied Machine Learning, Automata Theory, and C++ Systems.",
   description:
     "A curated index of five verified Computer Science projects demonstrating first-principles problem solving, architectural trade-offs, and software design under concrete operational constraints."
 };
 
 export const projectsData = [
   {
-    id: "northrise-library-search",
-    title: "Northrise University Library Search Engine",
+    id: "library-search-engine",
+    title: "Library Search & Information Retrieval System",
     category: "Information Retrieval",
     categoryCode: "IR-01",
     status: "Open Source // Tested",
-    timeline: "Academic Milestone / 2026",
+    timeline: "Applied IR Milestone / 2026",
     featured: true,
     shortDescription:
-      "Full-text academic document discovery engine implementing vector space text modeling with TF-IDF term weighting and high-dimensional cosine similarity ranking.",
+      "Full-text document discovery engine implementing vector space text modeling with TF-IDF term weighting and high-dimensional cosine similarity ranking.",
     technologies: [
       "Python 3.10+",
       "Flask 3.x",
@@ -41,13 +41,13 @@ export const projectsData = [
     },
     caseStudy: {
       context:
-        "University students and faculty require fast, relevance-ranked discovery across academic course notes, algorithmic references, and institutional documents. Traditional substring or grep-based searches cannot evaluate term significance or rank search results across multi-document collections.",
+        "Academic collections and technical libraries require fast, relevance-ranked discovery across lecture notes, algorithmic references, and research documents. Traditional substring or grep-based lookups cannot evaluate term importance across multi-document collections or produce ranked results.",
       problem:
-        "Keyword lookups fail to rank relevance, lack term-frequency normalization, and cannot distinguish rare informative keywords from common English stop words. Furthermore, document collections evolve dynamically and require safe upload and instant indexing.",
+        "Basic keyword matching fails to score relevance, lacks document-frequency normalization, and cannot distinguish informative domain terms from common English stop words. Furthermore, document collections evolve dynamically and require safe upload and instant indexing.",
       objectives: [
         "Implement an algebraic Vector Space Model (VSM) using TF-IDF feature extraction with English stop-word filtering",
-        "Rank document relevance dynamically using high-dimensional cosine similarity scoring (0.0 - 1.0)",
-        "Provide automatic corpus auto-indexing on application launch across Computer Science lecture notes",
+        "Rank document relevance dynamically using high-dimensional cosine similarity scoring (0.0 to 1.0)",
+        "Provide automatic corpus auto-indexing on application launch across departmental and technical lecture notes",
         "Support real-time .txt document uploads with strict filename sanitization and instant index expansion"
       ],
       constraints: [
@@ -249,7 +249,7 @@ export const projectsData = [
     timeline: "Academic Systems Milestone / 2026",
     featured: false,
     shortDescription:
-      "Interactive C++11 academic grading tool evaluating multi-track continuous assessments, course percentage outcomes, and cumulative GPA under the Northrise University 4.33 scale.",
+      "Interactive C++11 academic evaluation tool computing multi-track continuous assessment (CA) weightings, summative course percentages, and cumulative GPA under a standard 4.33 collegiate grading scale.",
     technologies: [
       "C++11",
       "Object-Oriented Design",
@@ -264,17 +264,17 @@ export const projectsData = [
     },
     caseStudy: {
       context:
-        "University academic evaluation combines semester-long Continuous Assessment (CA) with a summative Final Examination. Coursework weights differ between courses with mid-semester examinations (50% CA) and courses without (35% CA).",
+        "Collegiate academic evaluation combines semester-long Continuous Assessment (CA) with a summative Final Examination. Coursework weights differ between courses with mid-semester examinations (50% CA) and courses without (35% CA).",
       problem:
         "Students and advisors need an accurate tool to compute weighted CA marks and cumulative GPA. The recovered code contained a double-weighting bug that halved CA contributions, artificially capping the maximum possible score at 75% and making top GPAs (4.00/4.33) unreachable.",
       objectives: [
         "Implement dual assessment structures: Mid-Semester Track (50% CA + 50% Exam) and Coursework Track (35% CA + 65% Exam)",
         "Correct the double-weighting calculation bug so that scores accurately reach the full 0%–100% range",
-        "Convert final unweighted arithmetic mean course percentages to the Northrise University 4.33 GPA scale",
+        "Convert final unweighted arithmetic mean course percentages to a standardized 4.33 collegiate GPA scale",
         "Replace non-standard C99 variable-length arrays with standard ISO C++ std::vector<Course>"
       ],
       constraints: [
-        "In the non-mid-semester track, the 65% final examination weighting is an engineering assumption based on the unallocated balance (35% + 65% = 100%), not confirmed university policy",
+        "In the non-mid-semester track, the 65% final examination weighting is an engineering assumption based on the unallocated balance (35% + 65% = 100%)",
         "Courses are evaluated with equal weight; credit-hour weighting is not currently factored"
       ],
       architecture:

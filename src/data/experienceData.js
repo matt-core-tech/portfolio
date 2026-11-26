@@ -6,8 +6,8 @@
  */
 
 export const experienceData = {
-  marginalTag: "[SECTION 04 // PROFESSIONAL RECORD]",
-  sectionTitle: "Experience",
+  marginalTag: "[SECTION 03 // PROFESSIONAL RECORD & LEADERSHIP]",
+  sectionTitle: "Experience & Contributions",
   headline: "Practical technical delivery across machine learning data pipelines, academic instruction, systems support, and community operations.",
 
   roles: [

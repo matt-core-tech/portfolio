@@ -11,7 +11,7 @@ export default function Experience() {
         {/* Section Header & Marginalia */}
         <div className="section-marginalia">
           <span className="marginal-tag font-mono">{marginalTag}</span>
-          <span className="marginal-index font-mono">04 // RECORD</span>
+          <span className="marginal-index font-mono">03 // RECORD</span>
         </div>
 
         {/* Editorial Heading */}

@@ -9,7 +9,7 @@
  */
 
 export const skillsData = {
-  marginalTag: "[SECTION 03 // TECHNICAL CAPABILITIES]",
+  marginalTag: "[SECTION 02 // TECHNICAL CAPABILITIES]",
   sectionTitle: "Technical Skills",
   headline: "Domain capabilities grounded in formal computer science, verifiable codebases, and production engineering practices.",
 
@@ -18,10 +18,10 @@ export const skillsData = {
       id: "languages",
       title: "Programming Languages",
       code: "DOM_01",
-      description: "Languages used across core projects, algorithm implementations, and academic peer mentoring.",
+      description: "Languages used across core projects, algorithmic state engines, and academic peer mentoring.",
       skills: [
-        { name: "Python", context: "Primary language: Automata engine, ML predictor, Vector IR search, Magic Square solver, and GPA engine." },
-        { name: "C++", context: "Academic peer mentoring, OOP architecture, memory management, and data structures tutoring." },
+        { name: "Python 3", context: "Primary language: Automata engine, ML predictor, Vector IR search, Magic Square solver, and GPA engine." },
+        { name: "C++ (ISO C++11)", context: "Object-oriented systems, memory models, STL containers, input stream validation, and peer tutoring." },
         { name: "C", context: "Low-level computing foundations, procedural systems design, and pointer arithmetic." },
         { name: "JavaScript (ES6+)", context: "Modern client-side engineering, component state management, and asynchronous DOM lifecycles." },
         { name: "HTML5 & CSS3", context: "Semantic document architecture, custom design token systems, and responsive layouts." }
@@ -45,10 +45,10 @@ export const skillsData = {
       code: "DOM_03",
       description: "Supervised predictive modeling, feature engineering pipelines, and professional data labeling.",
       skills: [
-        { name: "Scikit-Learn & Classical ML", context: "Random Forest Classifier, Logistic Regression, hyperparameter tuning, and cross-validation." },
+        { name: "Scikit-Learn & Classical ML", context: "Random Forest Classifier, Gradient Boosting, Logistic Regression, and hyperparameter tuning." },
         { name: "Feature Engineering & Imputation", context: "Numeric imputation, standard scaling, categorical one-hot encoding, and pipeline serialization." },
         { name: "Commercial Data Annotation", context: "Professional dataset annotation, labeling, quality assurance, and taxonomy structuring at YENDA." },
-        { name: "Model Evaluation & Contextualization", context: "Precision, recall, F1-score, confusion matrix diagnostics, and baseline contextualization." }
+        { name: "Model Evaluation & Diagnostics", context: "Precision, recall, F1-score, confusion matrix diagnostics, and baseline contextualization." }
       ]
     },
     {
@@ -74,25 +74,6 @@ export const skillsData = {
         { name: "Test Automation (Pytest & Unittest)", context: "Automated test suites covering algorithmic invariants, state transitions, and edge cases." },
         { name: "Desktop GUI (Tkinter)", context: "Cross-platform desktop user interfaces with responsive event loops and input validation." }
       ]
-    }
-  ],
-
-  // Academic Mentorship & Certification Badges
-  certifications: [
-    {
-      title: "Peer Academic Mentor",
-      issuer: "Northrise University (Faculty of CS & IT)",
-      detail: "Certified in C++, Algorithms & Data Structures, Compiler Construction, and Network Security & Firewalls."
-    },
-    {
-      title: "Dean's List GPA Award",
-      issuer: "Northrise University",
-      detail: "Academic Excellence Recognition (3.53 GPA in Computer Science)."
-    },
-    {
-      title: "Basic First Aid & Humanitarian Service",
-      issuer: "Zambia Red Cross Society",
-      detail: "Certified in emergency first aid response, community public health, and pandemic relief operations."
     }
   ]
 };
