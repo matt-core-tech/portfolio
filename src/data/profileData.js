@@ -20,7 +20,7 @@ export const profileData = {
 
   // External Verification & Social Links
   links: {
-    github: "https://github.com/yourusername", // Placeholder: Replace with your GitHub URL
+    github: "https://github.com/matt-core-tech",
     linkedin: "https://linkedin.com/in/yourusername", // Placeholder: Replace with your LinkedIn URL
     email: "alex.rivera@example.com", // Placeholder: Replace with your email address
     cv: "#" // Path or URL to your downloadable CV (e.g., "/cv.pdf")

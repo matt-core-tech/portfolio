@@ -28,6 +28,24 @@ export default function About() {
         <div className="about-grid">
           {/* Column A: Academic Foundation & Personal Dimension */}
           <aside className="about-sidebar">
+            {/* Editorial Portrait Card */}
+            <div className="portrait-card">
+              <div className="portrait-image-wrapper">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/profile.png`}
+                  alt="Portrait of Matt, Computer Science student and software engineer"
+                  className="portrait-img"
+                  loading="lazy"
+                  width="340"
+                  height="360"
+                />
+              </div>
+              <div className="portrait-meta font-mono text-xs text-muted">
+                <span className="live-dot" aria-hidden="true"></span>
+                <span>ENGINEERING PROFILE // CS</span>
+              </div>
+            </div>
+
             {/* Academic Snapshot Card */}
             <div className="academic-card">
               <div className="card-header-bar">
